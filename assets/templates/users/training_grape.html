@@ -1,0 +1,46 @@
+{%extends 'users/userbase.html'%}
+{%load static%}
+{%block contents%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Training Results</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            text-align: center;
+            padding: 20px;
+        }
+        .container {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            display: inline-block;
+        }
+        h2 {
+            color: #333;
+        }
+        .result {
+            font-size: 18px;
+            font-weight: bold;
+            color: #007bff;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Model Training Results</h2>
+
+        <div class="result">Accuracy: {{ accuracy }}</div>
+        <div class="result">Validation Accuracy: {{ val_accuracy }}</div>
+        <div class="result">Loss: {{ loss }}</div>
+        <div class="result">Validation Loss: {{ val_loss }}</div>
+    </div>
+</body>
+</html>
+{%endblock%}
